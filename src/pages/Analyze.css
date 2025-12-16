@@ -1,0 +1,121 @@
+/* ---------- PAGE BACKGROUND ---------- */
+.app-container {
+  min-height: 100vh;
+  background: linear-gradient(to right, #1d2671, #c33764);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  color: white;
+  font-family: 'Inter', sans-serif;
+}
+
+/* ---------- TITLE ---------- */
+.title {
+  font-size: 42px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+  margin-bottom: 6px;
+  background: linear-gradient(90deg, #ffffff, #f5d27a);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+  font-size: 16px;
+  opacity: 0.9;
+  margin-bottom: 30px;
+}
+
+/* ---------- CARD ---------- */
+.form-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-radius: 16px;
+  padding: 28px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ---------- INPUTS ---------- */
+.form-card input[type="file"] {
+  background: rgba(255, 255, 255, 0.85); /* softer than button */
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 14px;
+  color: #1d2671;
+  font-family: 'Inter', sans-serif;
+  border: 1px solid rgba(29, 38, 113, 0.25); /* subtle outline */
+}
+
+.form-card input[type="file"]::file-selector-button {
+  background: rgba(29, 38, 113, 0.08); /* soft neutral */
+  color: #1d2671;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-right: 10px;
+  transition: background 0.2s ease;
+}
+
+.form-card input[type="file"]::file-selector-button:hover {
+  background: rgba(29, 38, 113, 0.15);
+}
+
+
+/* ✅ Hover effect */
+.form-card input[type="file"]::file-selector-button:hover {
+  opacity: 0.9;
+}
+
+
+.form-card textarea {
+  resize: none;
+  border-radius: 12px;
+  padding: 12px;
+  border: none;
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+  outline: none;
+}
+
+/* ---------- BUTTON ---------- */
+.form-card button {
+  margin-top: 10px;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  background: linear-gradient(90deg, #f5d27a, #fbbf24);
+  color: #1d2671;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+
+.form-card button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(251, 191, 36, 0.4);
+}
+
+.form-card button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* ---------- ERROR ---------- */
+.error-text {
+  margin-top: 8px;
+  color: #ffd1d1;
+  font-size: 14px;
+  text-align: center;
+}

@@ -1,0 +1,68 @@
+.interview-result-page {
+  min-height: 100vh;
+  background: linear-gradient(to right, #1d2671, #c33764);
+  padding: 140px 32px 60px;
+  color: white;
+}
+
+.result-title {
+  font-size: 34px;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 6px;
+  color: #f5d27a;
+}
+
+.result-subtitle {
+  text-align: center;
+  font-size: 15px;
+  opacity: 0.9;
+  margin-bottom: 40px;
+}
+
+.result-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 28px;
+  max-width: 1200px;
+  margin: 0 auto 40px;
+}
+
+.result-card {
+  background: rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(14px);
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+}
+
+.result-card h3 {
+  color: #f5d27a;
+  margin-bottom: 12px;
+}
+
+.result-card ul {
+  padding-left: 18px;
+}
+
+.result-card li {
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+.muted {
+  opacity: 0.75;
+}
+
+.primary-btn {
+  display: block;
+  margin: 0 auto;
+  padding: 14px 28px;
+  border-radius: 14px;
+  border: none;
+  font-size: 16px;
+  font-weight: 700;
+  background: linear-gradient(to right, #f5d27a, #f7c948);
+  color: #1d2671;
+  cursor: pointer;
+}
